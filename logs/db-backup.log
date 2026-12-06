@@ -1,0 +1,14 @@
+2026-12-03 13:00:33.792 IST [ERROR] op=TEST_CONNECTION id=test-460abd05 status=FAILED db=sqlite:my.db location=./my.db start=2026-12-03T07:30:33.768612Z end=2026-12-03T07:30:33.788037Z duration=20 ms (20ms) error="SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db"
+2026-12-03 13:00:34.174 IST [INFO] Testing database connection for ./my.db
+2026-12-03 13:00:34.185 IST [ERROR] op=BACKUP id=20261203T073034Z-4f9ccd status=FAILED db=sqlite:my.db type=full storage=local start=2026-12-03T07:30:34.169481Z end=2026-12-03T07:30:34.185097Z duration=16 ms (16ms) error="SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db"
+2026-12-03 13:00:34.186 IST [ERROR] Backup failed | SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db
+2026-12-03 13:00:34.826 IST [INFO] Testing database connection for ./my.db
+2026-12-03 13:00:34.837 IST [ERROR] op=BACKUP id=20261203T073034Z-712830 status=FAILED db=sqlite:my.db type=incremental storage=local start=2026-12-03T07:30:34.821990Z end=2026-12-03T07:30:34.836490Z duration=15 ms (15ms) error="SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db"
+2026-12-03 13:00:34.838 IST [ERROR] Backup failed | SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db
+2026-12-03 13:11:09.719 IST [ERROR] op=TEST_CONNECTION id=test-49c6dbb7 status=FAILED db=sqlite:my.db location=./my.db start=2026-12-03T07:41:09.581551Z end=2026-12-03T07:41:09.705560Z duration=124 ms (124ms) error="SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db"
+2026-12-03 13:11:11.245 IST [INFO] Testing database connection for ./my.db
+2026-12-03 13:11:11.264 IST [ERROR] op=BACKUP id=20261203T074111Z-36f87b status=FAILED db=sqlite:my.db type=full storage=local start=2026-12-03T07:41:11.233746Z end=2026-12-03T07:41:11.262800Z duration=29 ms (29ms) error="SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db"
+2026-12-03 13:11:11.271 IST [ERROR] Backup failed | SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db
+2026-12-03 13:11:11.976 IST [INFO] Testing database connection for ./my.db
+2026-12-03 13:11:11.992 IST [ERROR] op=BACKUP id=20261203T074111Z-c11b85 status=FAILED db=sqlite:my.db type=incremental storage=local start=2026-12-03T07:41:11.971526Z end=2026-12-03T07:41:11.991869Z duration=20 ms (20ms) error="SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db"
+2026-12-03 13:11:12.000 IST [ERROR] Backup failed | SQLite database file does not exist: /Users/aldrinjerry/Downloads/db_utility/./my.db

@@ -1,0 +1,15 @@
+{
+  "db-type": "postgresql",
+  "host": "localhost",
+  "port": 5432,
+  "username": "postgres",
+  "database": "appdb",
+  "backup-type": "incremental",
+  "compression": "gzip",
+  "storage": "local",
+  "output-dir": "./backups",
+  "log-file": "./logs/db-backup.log",
+  "verify": true,
+  "retain": 14,
+  "notify-on": "always"
+}
